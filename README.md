@@ -48,11 +48,6 @@ npm install -g newman newman-reporter-htmlextra
 🛠️ Tech Stack
 Postman • Newman CLI • JavaScript • REST API • GitHub Actions
 
-👨‍💻 Author
-Dhrubjyoti Chattopadhyay
-
-QA Automation Engineer | GitHub Profile🛠️ Tech Stack
-Postman • Newman CLI • JavaScript • REST API • GitHub Actions
 
 👨‍💻 Author
 Dhrubjyoti Chattopadhyay
